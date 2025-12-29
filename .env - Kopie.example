@@ -1,0 +1,7 @@
+DISCORD_BOT_TOKEN=your_token_here
+CLIENT_ID=your_client_id_here
+GUILD_ID=your_guild_id_here
+BOARD_CHANNEL_ID=your_board_channel_id_here
+ADMIN_ROLE_IDS=role_id_1,role_id_2
+SESSION_CHANNEL_ID=optional_channel_id
+MEMBER_COUNT_CHANNEL_ID=optional_channel_id

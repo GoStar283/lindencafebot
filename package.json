@@ -1,0 +1,19 @@
+{
+  "name": "linden-cafe-bot",
+  "version": "1.0.0",
+  "description": "Linden Cafe Discord bot for session management, member tracking, and goal setting",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node src/bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "fs-extra": "^11.1.1",
+    "@discordjs/rest": "^2.0.1",
+    "discord-api-types": "^0.37.61"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

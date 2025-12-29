@@ -1,0 +1,8 @@
+node_modules/
+src/config.json
+.env
+.env.local
+data/sessions.json
+data/admins.json
+*.log
+.DS_Store
